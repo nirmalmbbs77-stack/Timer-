@@ -1,0 +1,6 @@
+{
+  "name": "Tempo",
+  "description": "A clean Material Design 3 countdown timer with quick presets, keypad input, and audio-haptic alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

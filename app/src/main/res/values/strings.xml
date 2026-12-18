@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Tempo</string>
+    <string name="timer_label_default">Timer</string>
+    <string name="timer_edit_label_hint">Timer label (optional)</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">Running</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_finished">Time\'s up!</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_add_minute">+1 min</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_done">Done</string>
+    <string name="cd_toggle_sound">Toggle timer sound</string>
+    <string name="cd_toggle_vibration">Toggle vibration alert</string>
+    <string name="cd_edit_time">Edit timer duration</string>
+    <string name="cd_edit_label">Edit timer label</string>
+    <string name="cd_decrease_minute">Decrease by 1 minute</string>
+    <string name="cd_increase_minute">Increase by 1 minute</string>
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="presets_title">Quick Presets</string>
+    <string name="keypad_title">Set Duration</string>
+    <string name="ends_at_format">Ends at %1$s</string>
+</resources>
